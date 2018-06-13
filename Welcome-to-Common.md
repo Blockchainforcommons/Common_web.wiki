@@ -1,5 +1,3 @@
-Welcome to Common. 
-
 Our mission is to build a secure and usable tool for the thousands of changemakers with super good ideas for a better society, large or small. Blockchain could help them to stay focused on creating social value, being releaved from heavy administrative tasks and running costs.
 
 Enough good ideas, its time to focus on execution.
